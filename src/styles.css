@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+html,
+body {
+  background: var(--sw-bg);
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
