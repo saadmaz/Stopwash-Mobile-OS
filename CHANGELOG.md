@@ -23,4 +23,7 @@
 
 ### Added
 
+- Phone-first web app on the STOPWASH OS API: device pairing and PIN sign-in, live queue with floor status changes, new orders, checkout (cash, card, split, discounts with manager override), WhatsApp receipts, vehicle history, shift totals and cash-outs, manager dashboard, alerts, shift approvals, device registration and leave requests.
+- Idempotent writes that reuse the same key on retry, so a dropped connection never charges or queues twice.
+- CI: lint, formatting, type check, tests and build on every push and pull request.
 - Repository scaffold: community files, issue and pull request templates.
