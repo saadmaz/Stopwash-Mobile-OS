@@ -21,6 +21,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The favicon is now the lime STOPWASH mark on its own, with no navy box behind it, in the browser tab (SVG and ICO). Home-screen and app icons keep their background, since iOS and Android need one.
+
 ### Added
 
 - Phone-first web app on the STOPWASH OS API: device pairing and PIN sign-in, live queue with floor status changes, new orders, checkout (cash, card, split, discounts with manager override), WhatsApp receipts, vehicle history, shift totals and cash-outs, manager dashboard, alerts, shift approvals, device registration and leave requests.
